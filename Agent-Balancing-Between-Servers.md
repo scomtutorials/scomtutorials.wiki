@@ -1,4 +1,4 @@
-![](http://kevingreeneitblog.blogspot.com/2017/02/scom-2016-curious-case-of-missing-agent.html)	1. Move some of the mo001 to mo002
+![](http://kevingreeneitblog.blogspot.com/2017/02/scom-2016-curious-case-of-missing-agent.html)![](http://kevingreeneitblog.blogspot.com/2017/02/scom-2016-curious-case-of-missing-agent.html)	1. Move some of the mo001 to mo002
 
 	Administration  - Agent Managed
 
